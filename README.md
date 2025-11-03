@@ -6,7 +6,7 @@
 ---
 
 ### 🚀 About Me  
-- 💻 Passionate **Web Developer** with a strong interest in **Cloud Computing** and **DevOps**  
+- 💻 Passionate **MERN Stack Developer** with a strong interest in **Cloud Computing** and **DevOps**  
 - 🧠 solve problems and automating workflows using **CI/CD Pipelines**  
 - 🤝 Open to collaborations, internships, and open-source contributions  
 ---
